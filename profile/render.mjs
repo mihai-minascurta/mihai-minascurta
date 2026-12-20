@@ -399,7 +399,7 @@ config.projects.forEach((p, idx) => {
       o += text(60, 52, p.name, { size: 25, weight: 700, fill: th.text, cls: ctx.anim("rise", 0.3) });
       wrap(p.text, Math.floor((W - 72) / 10.7)).slice(0, 4).forEach((line, i) => { o += text(36, 98 + i * 27, line, { size: 17, fill: th.text, cls: ctx.anim("rise", 0.6 + i * 0.2) }); });
       let x = 36;
-      const lang = D.repoLanguage?.[p.repo] ?? p.language;
+      const lang = p.language ?? Object.entries(D.repoLanguage ?? {}).find(([k]) => k.toLowerCase() === p.repo.toLowerCase())?.[1] ?? null;
       o += `<g class="${ctx.anim("fade", 1.6)}">`;
       if (lang) { o += sq(x, 215, 12, "l3", 3) + text(x + 20, 227, lang, { size: 15, fill: th.text }); x += 20 + lang.length * 9 + 22; }
       p.tags.forEach((tag) => {

@@ -110,5 +110,8 @@
       "url": "https://www.linkedin.com/in/minascurta-mihai",
       "icon": "linkedin"
     }
+  ],
+  "languageExclude": [
+    "mihai-minascurta"
   ]
 }

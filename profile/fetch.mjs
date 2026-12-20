@@ -50,7 +50,8 @@ const u = json.data.user;
 const repos = u.repositories.nodes;
 
 const langSizes = {};
-for (const r of repos) for (const e of r.languages.edges) langSizes[e.node.name] = (langSizes[e.node.name] ?? 0) + e.size;
+const skip = new Set((config.languageExclude ?? []).map((n) => n.toLowerCase()));
+for (const r of repos) { if (skip.has(r.name.toLowerCase())) continue; for (const e of r.languages.edges) langSizes[e.node.name] = (langSizes[e.node.name] ?? 0) + e.size; }
 
 const data = {
   fetchedAt: new Date().toISOString(),
