@@ -16,7 +16,7 @@ const real = existsSync(dataFile) ? JSON.parse(readFileSync(dataFile, "utf8")) :
 const SAMPLE = !real;
 const FULL = 1280;
 const HALF = 630;
-const T = 12; // seconds per loop
+const T = 150; // seconds per loop: cards build in the first seconds, stay put, clear just before the loop restarts
 
 /* ---------- small helpers ---------- */
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -70,7 +70,7 @@ function makeCtx() {
   return { anim, css };
 }
 function buildKf(kind, s, extra, name) {
-  const H = 9.6 + Math.min(0.9, 0.12 * s); // clear starts
+  const H = T - 2.4 + Math.min(0.9, 0.12 * s); // clear starts
   const E = H + 0.7; // cleared
   const hold = (hide, show, mid) => {
     const st = [[0, hide]];
