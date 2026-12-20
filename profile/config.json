@@ -1,0 +1,114 @@
+{
+  "username": "mihai-minascurta",
+  "name": "MIHAI",
+  "tagline": "Learning how systems run, and how agents can put them to work for a business.",
+  "detail": "Bucharest University of Economic Studies",
+  "about": [
+    {
+      "message": "taking what I learned into the business side of things",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "hooked on combining all of it with AI agents",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "cloud: AWS, Terraform and infrastructure as code",
+      "date": "Oct 2026"
+    },
+    {
+      "message": "containers: Docker, Kubernetes and CI/CD pipelines",
+      "date": "Sep 2026"
+    },
+    {
+      "message": "networking: how machines really talk to each other",
+      "date": "Aug 2026"
+    },
+    {
+      "message": "looked for more automation and found DevOps",
+      "date": "Jun 2026"
+    },
+    {
+      "message": "Python automation course: Selenium and browser scripts",
+      "date": "Mar 2026"
+    }
+  ],
+  "stack": [
+    "Linux",
+    "Networking",
+    "Python",
+    "FastAPI",
+    "Docker",
+    "Git",
+    "GitHub Actions",
+    "Kubernetes",
+    "Helm",
+    "Terraform",
+    "AWS",
+    "Prometheus",
+    "Grafana",
+    "AI Agents"
+  ],
+  "projects": [
+    {
+      "name": "NetOps Sentinel",
+      "repo": "netops-sentinel",
+      "text": "My biggest project so far. When something breaks in my network lab, it opens an incident, collects the evidence and asks an AI what probably happened. I make the call.",
+      "language": null,
+      "tags": [
+        "alerting",
+        "incidents",
+        "AI"
+      ]
+    },
+    {
+      "name": "Taskflow",
+      "repo": "taskflow",
+      "text": "A task manager that reached me as plain code. I gave it containers, a CI/CD pipeline, a home on AWS and a chat assistant you can ask how things are running.",
+      "language": null,
+      "tags": [
+        "CI/CD",
+        "Docker",
+        "AWS"
+      ]
+    },
+    {
+      "name": "audit-notes-service",
+      "repo": "audit-notes-service",
+      "text": "Every push has to clear three gates on its way to Kubernetes. If one fails, nothing after it runs.",
+      "language": "Python",
+      "tags": [
+        "Kubernetes",
+        "kind",
+        "CI gates"
+      ],
+      "pair": "left"
+    },
+    {
+      "name": "audit-notes-service-eks",
+      "repo": "audit-notes-service-eks",
+      "text": "The same app, now on EKS. Terraform builds the ground under it layer by layer, and can tear it all down and start over.",
+      "language": null,
+      "tags": [
+        "Terraform",
+        "EKS",
+        "Helm"
+      ],
+      "pair": "right"
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "handle": "officialminascurtamihai@gmail.com",
+      "url": "mailto:officialminascurtamihai@gmail.com",
+      "icon": "email"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/minascurta-mihai",
+      "url": "https://www.linkedin.com/in/minascurta-mihai",
+      "icon": "linkedin"
+    }
+  ]
+}
